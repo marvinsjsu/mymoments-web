@@ -45,7 +45,7 @@ const Login: FC<IProps> = ({ login, currentUrl }) => {
       <StyledLogin>
         <div className="wrapper">
           {invalidLogin && (
-            <div className="alert">
+            <div className="alert" role="alert">
               {errorMessage}
             </div>
           )}

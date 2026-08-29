@@ -79,6 +79,6 @@ describe("Login component", () => {
 
   it("does not show an error message initially", () => {
     renderLogin();
-    expect(screen.queryByRole("alert")).not.toBeInTheDocument();
+    expect(screen.queryByRole("alert")).not.toBeInTheDocument(); // relies on role="alert" in Login.tsx
   });
 });
