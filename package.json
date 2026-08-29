@@ -10,7 +10,8 @@
     "build": "cross-env NODE_ENV=production webpack --mode production",
     "clean": "rimraf dis/ && rimraf public/app",
     "lint": "eslint . --ext .js,.tsx,.ts",
-    "lint:fix": "es lint .--efix --ext .js,.tsx,.ts",
+    "lint:fix": "eslint . --fix --ext .js,.tsx,.ts",
+    "format": "prettier --write \"src/**/*.{ts,tsx,js,json}\"",
     "test": "jest src",
     "test:coverage": "jest src --coverage"
   },
