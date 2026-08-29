@@ -51,4 +51,8 @@ app.get("*", (req: Request, res: Response) => {
   res.sendFile(HTML_FILE);
 });
 
-app.listen(port, () => console.log(`Running at http://localhost:${port}`));
+export { app };
+
+if (require.main === module) {
+  app.listen(port, () => console.log(`Running at http://localhost:${port}`));
+}
