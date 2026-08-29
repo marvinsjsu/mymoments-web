@@ -25,7 +25,7 @@ module.exports = {
         "<rootDir>/src/components/**/*.test.tsx",
         "<rootDir>/src/pages/**/*.test.tsx",
       ],
-      setupFilesAfterFramework: ["<rootDir>/jest.setup.ts"],
+      setupFilesAfterEnv: ["<rootDir>/jest.setup.ts"],
       globals: {
         "ts-jest": {
           tsconfig: "<rootDir>/tsconfig.json",
